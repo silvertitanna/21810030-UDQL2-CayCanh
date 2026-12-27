@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Store.cs;../Models.cs"/>
+    <None Include="../init.sql" CopyToOutputDirectory="PreserveNewest"/>
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.*"/>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="6.1.4"/>
+  </ItemGroup>
+</Project>

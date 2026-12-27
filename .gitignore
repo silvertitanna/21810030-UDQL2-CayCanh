@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+*.user
+*.zip
+pat.txt
+.env
+NopBai/
+*.mdf
+*.ldf

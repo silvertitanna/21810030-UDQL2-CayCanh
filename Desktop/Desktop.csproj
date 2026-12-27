@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <UseWinUI>true</UseWinUI>
+    <DefineConstants Condition="'$(Final)' == 'true'">$(DefineConstants);FINAL</DefineConstants>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <PlatformTarget>x64</PlatformTarget>
+    <WindowsPackageType>None</WindowsPackageType>
+    <WindowsAppSDKSelfContained>true</WindowsAppSDKSelfContained>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="1.8.251106002"/>
+  </ItemGroup>
+  <ItemGroup Condition="'$(Final)' != 'true'">
+    <Compile Include="../Store.cs"/>
+    <None Include="../init.sql" CopyToOutputDirectory="PreserveNewest"/>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="6.1.4"/>
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.*"/>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="../Models.cs"/>
+  </ItemGroup>
+</Project>
