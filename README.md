@@ -1,5 +1,6 @@
 # Cửa hàng cây cảnh văn phòng
 Phùng Hữu Duy Quang · 21810030 · Lập trình ứng dụng quản lý 2
+
 VideoDemo: https://www.youtube.com/watch?v=2wT139uHpdQ
 
 Cửa hàng nhỏ bán cây theo chậu. Người quản trị nhập cây, phân loại, theo dõi khách và tạo đơn nhiều dòng. Giá và số lượng tính theo đồng và chậu.
